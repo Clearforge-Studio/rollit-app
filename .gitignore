@@ -166,3 +166,16 @@ app.*.symbols
 
 *revenuecat*.json
 .vscode
+
+# Captures du Play Store / App Store : régénérables par script, jamais versionnées
+docs/store/**/raw/
+docs/store/**/device/
+docs/store/**/final/
+docs/store/**/framed/
+docs/store/**/phone/
+docs/store/**/screenshots/
+docs/store/ios/
+docs/assets/android/**/screenshots/
+docs/android/**/screenshots/
+docs/screenshots/
+test/failures/
